@@ -1,0 +1,301 @@
+@media (min-width: 1024px) {
+  #abaLancadas {
+    display: grid;
+    gap: 18px;
+  }
+
+  #abaLancadas .estadia-form-box {
+    padding: 22px;
+    border-radius: 24px;
+  }
+
+  #abaLancadas .estadia-form-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 18px;
+  }
+
+  #abaLancadas .estadia-form-title h2 {
+    font-size: 22px;
+    line-height: 1.1;
+  }
+
+  .estadia-form-hint {
+    padding: 8px 12px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: rgba(37,99,235,.08);
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 900;
+    white-space: nowrap;
+  }
+
+  /* Layout simples e profissional: sem campos espremidos */
+  #abaLancadas .estadia-form-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    align-items: end;
+  }
+
+  #abaLancadas .estadia-form-grid .field {
+    min-width: 0;
+    margin: 0;
+  }
+
+  #abaLancadas .estadia-form-grid label {
+    font-size: 11px;
+    margin-bottom: 6px;
+    white-space: nowrap;
+  }
+
+  #abaLancadas .estadia-form-grid input,
+  #abaLancadas .estadia-form-grid select {
+    height: 44px;
+    min-height: 44px;
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  /* Campos importantes maiores */
+  #abaLancadas .estadia-form-grid .field:nth-child(3),
+  #abaLancadas .estadia-form-grid .field:nth-child(5) {
+    grid-column: span 2;
+  }
+
+  /* Dropzone/anexos ocupam linha inteira */
+  #abaLancadas .estadia-form-grid > div:not(.field),
+  #abaLancadas .estadia-form-grid .wide {
+    grid-column: 1 / -1;
+  }
+
+  #abaLancadas .estadia-calc-preview,
+  #abaConsultaLancadas .estadia-calc-preview {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+    gap: 14px;
+    margin-top: 16px;
+  }
+
+  #abaConsultaLancadas .estadia-calc-preview {
+    grid-template-columns: repeat(6, minmax(130px, 1fr));
+  }
+
+  #abaLancadas .preview-card,
+  #abaConsultaLancadas .preview-card {
+    padding: 15px 16px;
+    border-radius: 18px;
+  }
+
+  #abaLancadas .preview-card strong,
+  #abaConsultaLancadas .preview-card strong {
+    font-size: 23px;
+  }
+
+  #abaLancadas .estadia-form-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 14px;
+  }
+
+  #abaLancadas .estadia-form-actions .btn-full {
+    width: auto;
+    min-width: 240px;
+    margin-top: 0;
+  }
+
+  #abaLancadas .estadia-filter-box,
+  #abaConsultaLancadas .estadia-filter-box {
+    padding: 18px 20px;
+    border-radius: 24px;
+  }
+
+  #abaLancadas .estadia-filters,
+  #abaConsultaLancadas .estadia-filters {
+    display: grid;
+    grid-template-columns: minmax(280px, 2fr) 150px 190px 145px 145px;
+    gap: 10px;
+    align-items: center;
+  }
+
+  #abaLancadas .estadia-filters input,
+  #abaLancadas .estadia-filters select,
+  #abaConsultaLancadas .estadia-filters input,
+  #abaConsultaLancadas .estadia-filters select {
+    height: 42px;
+    min-height: 42px;
+    font-size: 13px;
+  }
+
+  #abaLancadas .estadia-table-wrap,
+  #abaConsultaLancadas .estadia-table-wrap {
+    border-radius: 24px;
+    overflow: hidden;
+  }
+
+  #abaLancadas .table-scroll,
+  #abaConsultaLancadas .table-scroll {
+    overflow-x: auto;
+  }
+
+  #abaLancadas table,
+  #abaConsultaLancadas table {
+    font-size: 12px;
+    min-width: 1500px;
+  }
+
+  #abaLancadas th,
+  #abaConsultaLancadas th {
+    font-size: 10px;
+    white-space: nowrap;
+  }
+
+  #abaLancadas th,
+  #abaLancadas td,
+  #abaConsultaLancadas th,
+  #abaConsultaLancadas td {
+    padding: 9px 8px;
+    vertical-align: top;
+  }
+
+  #abaLancadas .actions,
+  #abaConsultaLancadas .actions {
+    min-width: 178px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  #abaLancadas .actions .btn-small,
+  #abaLancadas .actions a,
+  #abaConsultaLancadas .actions .btn-small,
+  #abaConsultaLancadas .actions a {
+    padding: 7px 9px;
+    font-size: 11px;
+  }
+
+  #abaConsultaLancadas details summary {
+    cursor: pointer;
+    color: var(--muted);
+    font-weight: 900;
+  }
+}
+
+.consulta-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(0,0,0,.62);
+  backdrop-filter: blur(10px);
+}
+
+.consulta-modal {
+  width: min(920px, 100%);
+  max-height: min(760px, 92vh);
+  overflow: auto;
+  padding: 22px;
+  border-radius: 28px;
+  border: 1px solid rgba(255,255,255,.12);
+  background: linear-gradient(145deg, rgba(15,23,42,.98), rgba(2,6,23,.98));
+  box-shadow: 0 28px 90px rgba(0,0,0,.48);
+}
+
+.consulta-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.consulta-detail-grid > div,
+.consulta-history-item {
+  padding: 14px;
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,.09);
+  background: rgba(255,255,255,.035);
+}
+
+.consulta-detail-grid small,
+.consulta-history-item small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.consulta-detail-grid strong {
+  display: block;
+  margin-top: 4px;
+  font-size: 15px;
+}
+
+.consulta-modal-section {
+  margin-top: 18px;
+}
+
+.consulta-modal-section h3 {
+  margin: 0 0 10px;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  color: var(--muted);
+}
+
+.consulta-history-item {
+  margin-bottom: 8px;
+}
+
+@media (min-width: 1500px) {
+  #abaLancadas .estadia-form-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  #abaLancadas .estadia-form-grid .field:nth-child(3),
+  #abaLancadas .estadia-form-grid .field:nth-child(5) {
+    grid-column: span 2;
+  }
+
+  #abaLancadas table,
+  #abaConsultaLancadas table {
+    min-width: 100%;
+  }
+}
+
+@media (max-width: 1023px) {
+  .estadia-form-hint {
+    display: none;
+  }
+
+  #abaConsultaLancadas .estadia-calc-preview {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .consulta-detail-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .consulta-modal-backdrop {
+    padding: 12px;
+    align-items: flex-end;
+  }
+
+  .consulta-modal {
+    max-height: 88vh;
+    border-radius: 24px 24px 0 0;
+  }
+
+  .consulta-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
